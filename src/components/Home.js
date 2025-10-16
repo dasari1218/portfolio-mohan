@@ -18,7 +18,7 @@ export default function Home() {
         <div className="profile-wrapper mb-4">
           <img
             src={profileImg}
-            alt="No image"
+            alt="Dasari Mohan Kumar"
             className="profile-img shadow"
           />
         </div>
